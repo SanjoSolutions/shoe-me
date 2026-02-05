@@ -1,6 +1,6 @@
 {
   "common": {
-    "appName": "Next.js Supabase SaaS Starter",
+    "appName": "ShoeMe",
     "loading": "Lädt...",
     "error": "Ein Fehler ist aufgetreten",
     "save": "Speichern",
@@ -11,6 +11,8 @@
     "previous": "Zurück"
   },
   "nav": {
+    "shop": "Shop",
+    "admin": "Admin",
     "invite": "Einladen",
     "members": "Mitglieder",
     "activity": "Aktivität",
@@ -454,6 +456,243 @@
       "title": "Bereit loszulegen?",
       "description": "Schließen Sie sich Tausenden von Entwicklern an, die mit unserem SaaS-Starter-Kit bauen.",
       "button": "Heute mit dem Bauen beginnen"
+    }
+  },
+  "shop": {
+    "title": "Shop",
+    "showingProducts": "{count} von {total} Produkten",
+    "noProducts": "Keine Produkte gefunden",
+    "categories": {
+      "sneakers": "Sneakers",
+      "boots": "Stiefel",
+      "sandals": "Sandalen",
+      "formal": "Business",
+      "athletic": "Sport"
+    },
+    "filters": {
+      "search": "Suche",
+      "searchPlaceholder": "Produkte suchen...",
+      "category": "Kategorie",
+      "brand": "Marke",
+      "size": "Größe",
+      "color": "Farbe",
+      "priceRange": "Preisbereich",
+      "min": "Min",
+      "max": "Max",
+      "clearAll": "Filter löschen"
+    },
+    "product": {
+      "selectSize": "Größe wählen",
+      "selectColor": "Farbe wählen",
+      "size": "Größe",
+      "outOfStock": "Ausverkauft",
+      "noSizesAvailable": "Keine Größen verfügbar",
+      "inStock": "Auf Lager",
+      "onlyXLeft": "Nur noch {count} verfügbar!",
+      "addToCart": "In den Warenkorb",
+      "adding": "Wird hinzugefügt...",
+      "pleaseSelectSize": "Bitte wählen Sie eine Größe",
+      "addToCartError": "Fehler beim Hinzufügen zum Warenkorb",
+      "category": "Kategorie",
+      "sku": "Artikelnummer"
+    }
+  },
+  "cart": {
+    "title": "Warenkorb",
+    "empty": "Ihr Warenkorb ist leer",
+    "emptyTitle": "Ihr Warenkorb ist leer",
+    "emptyDescription": "Sie haben noch keine Artikel hinzugefügt.",
+    "continueShopping": "Weiter einkaufen",
+    "size": "Größe",
+    "color": "Farbe",
+    "subtotal": "Zwischensumme",
+    "shipping": "Versand",
+    "free": "Kostenlos",
+    "freeShippingThreshold": "Noch {amount} für kostenlosen Versand",
+    "total": "Gesamt",
+    "checkout": "Zur Kasse",
+    "viewCart": "Warenkorb anzeigen",
+    "orderSummary": "Bestellübersicht",
+    "item": "Artikel",
+    "items": "Artikel",
+    "proceedToCheckout": "Zur Kasse"
+  },
+  "checkout": {
+    "title": "Kasse",
+    "contact": {
+      "title": "Kontaktinformationen",
+      "email": "E-Mail",
+      "emailHelp": "Wir senden Ihre Quittung und Bestellupdates hierhin"
+    },
+    "shipping": {
+      "title": "Lieferadresse"
+    },
+    "billing": {
+      "title": "Rechnungsadresse",
+      "sameAsShipping": "Gleich wie Lieferadresse"
+    },
+    "address": {
+      "name": "Vollständiger Name",
+      "line1": "Adresse",
+      "line2": "Wohnung, Suite usw. (optional)",
+      "line2Placeholder": "Wohnung, Suite usw.",
+      "city": "Stadt",
+      "state": "Bundesland",
+      "postalCode": "Postleitzahl",
+      "country": "Land",
+      "phone": "Telefon (optional)",
+      "phonePlaceholder": "Für Lieferupdates"
+    },
+    "summary": {
+      "title": "Bestellübersicht",
+      "subtotal": "Zwischensumme",
+      "shipping": "Versand",
+      "free": "Kostenlos",
+      "total": "Gesamt"
+    },
+    "errors": {
+      "emailRequired": "E-Mail ist erforderlich",
+      "addressRequired": "Bitte füllen Sie alle erforderlichen Adressfelder aus",
+      "checkoutFailed": "Checkout fehlgeschlagen. Bitte versuchen Sie es erneut."
+    },
+    "payNow": "Jetzt bezahlen",
+    "processing": "Wird verarbeitet...",
+    "secureCheckout": "Ihre Zahlung ist mit Stripe gesichert",
+    "success": {
+      "title": "Bestellung bestätigt!",
+      "message": "Vielen Dank für Ihren Einkauf.",
+      "emailSent": "Eine Bestätigungs-E-Mail wurde an {email} gesendet",
+      "viewOrders": "Meine Bestellungen anzeigen",
+      "continueShopping": "Weiter einkaufen"
+    },
+    "cancel": {
+      "title": "Checkout abgebrochen",
+      "message": "Ihre Bestellung wurde abgebrochen. Es wurden keine Kosten berechnet.",
+      "returnToCart": "Zurück zum Warenkorb",
+      "continueShopping": "Weiter einkaufen"
+    }
+  },
+  "orders": {
+    "title": "Meine Bestellungen",
+    "emptyTitle": "Noch keine Bestellungen",
+    "emptyDescription": "Wenn Sie einen Kauf tätigen, erscheinen Ihre Bestellungen hier.",
+    "startShopping": "Einkaufen starten",
+    "orderNumber": "Bestellung #{id}",
+    "placedOn": "Bestellt am {date}",
+    "backToOrders": "Zurück zu Bestellungen",
+    "status": {
+      "pending": "Ausstehend",
+      "paid": "Bezahlt",
+      "shipped": "Versendet",
+      "delivered": "Geliefert",
+      "cancelled": "Storniert"
+    },
+    "items": "Artikel",
+    "quantity": "Menge",
+    "subtotal": "Zwischensumme",
+    "shipping": "Versand",
+    "free": "Kostenlos",
+    "tax": "Steuern",
+    "total": "Gesamt",
+    "shippingAddress": "Lieferadresse",
+    "billingAddress": "Rechnungsadresse"
+  },
+  "admin": {
+    "nav": {
+      "products": "Produkte",
+      "orders": "Bestellungen"
+    },
+    "products": {
+      "title": "Produkte",
+      "totalProducts": "{count} Produkte",
+      "addProduct": "Produkt hinzufügen",
+      "noProducts": "Keine Produkte gefunden",
+      "active": "Aktiv",
+      "inactive": "Inaktiv",
+      "backToProducts": "Zurück zu Produkten",
+      "newProduct": "Neues Produkt",
+      "editProduct": "Produkt bearbeiten",
+      "table": {
+        "name": "Name",
+        "brand": "Marke",
+        "category": "Kategorie",
+        "price": "Preis",
+        "status": "Status",
+        "actions": "Aktionen"
+      },
+      "form": {
+        "name": "Produktname",
+        "description": "Beschreibung",
+        "price": "Preis (USD)",
+        "brand": "Marke",
+        "category": "Kategorie",
+        "images": "Bild-URLs",
+        "imagesPlaceholder": "Bild-URLs eingeben, eine pro Zeile",
+        "imagesHelp": "Eine Bild-URL pro Zeile eingeben",
+        "isActive": "Produkt ist aktiv und im Shop sichtbar",
+        "save": "Änderungen speichern",
+        "create": "Produkt erstellen",
+        "saving": "Wird gespeichert...",
+        "cancel": "Abbrechen"
+      },
+      "categories": {
+        "sneakers": "Sneakers",
+        "boots": "Stiefel",
+        "sandals": "Sandalen",
+        "formal": "Business",
+        "athletic": "Sport"
+      }
+    },
+    "variants": {
+      "title": "Produktvarianten",
+      "manageVariants": "Größen, Farben und Lagerbestand verwalten",
+      "backToProducts": "Zurück zu Produkten",
+      "addVariant": "Variante hinzufügen",
+      "noVariants": "Noch keine Varianten. Fügen Sie eine hinzu, um dieses Produkt verfügbar zu machen.",
+      "active": "Aktiv",
+      "inactive": "Inaktiv",
+      "confirmDelete": "Möchten Sie diese Variante wirklich löschen?",
+      "table": {
+        "size": "Größe",
+        "color": "Farbe",
+        "sku": "Artikelnummer",
+        "stock": "Lagerbestand",
+        "status": "Status",
+        "actions": "Aktionen"
+      },
+      "form": {
+        "size": "Größe",
+        "color": "Farbe",
+        "sku": "Artikelnummer",
+        "stock": "Lagerbestand",
+        "isActive": "Variante ist aktiv",
+        "add": "Variante hinzufügen",
+        "update": "Aktualisieren",
+        "saving": "Wird gespeichert...",
+        "cancel": "Abbrechen"
+      }
+    },
+    "orders": {
+      "title": "Bestellungen",
+      "totalOrders": "{count} Bestellungen",
+      "noOrders": "Keine Bestellungen gefunden",
+      "backToOrders": "Zurück zu Bestellungen",
+      "view": "Anzeigen",
+      "status": {
+        "pending": "Ausstehend",
+        "paid": "Bezahlt",
+        "shipped": "Versendet",
+        "delivered": "Geliefert",
+        "cancelled": "Storniert"
+      },
+      "table": {
+        "order": "Bestellung",
+        "customer": "Kunde",
+        "date": "Datum",
+        "total": "Gesamt",
+        "status": "Status",
+        "actions": "Aktionen"
+      }
     }
   }
 }

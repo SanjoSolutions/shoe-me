@@ -51,3 +51,36 @@ export async function requireOrgMember(orgId: string) {
 
   return { user, membership, organization }
 }
+
+/**
+ * Checks if the current user is an admin.
+ * Redirects to home if not an admin.
+ * Returns the user object.
+ */
+export async function requireAdmin() {
+  const user = await requireUser()
+
+  const isAdmin = user.user_metadata?.is_admin === "true"
+
+  if (!isAdmin) {
+    redirect("/")
+  }
+
+  return user
+}
+
+/**
+ * Checks if a user is an admin without requiring authentication.
+ * Returns boolean.
+ */
+export async function isAdmin(): Promise<boolean> {
+  const supabase = await createClient()
+  const { data } = await supabase.auth.getUser()
+  const user = data?.user
+
+  if (!user) {
+    return false
+  }
+
+  return user.user_metadata?.is_admin === "true"
+}

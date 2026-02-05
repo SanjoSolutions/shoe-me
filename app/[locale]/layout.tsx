@@ -5,6 +5,7 @@ import { getMessages, setRequestLocale } from "next-intl/server"
 import { notFound } from "next/navigation"
 import { CookieConsentProvider } from "@/components/cookie-consent/cookie-consent-provider"
 import { CookieConsentBanner } from "@/components/cookie-consent/cookie-consent-banner"
+import { CartProvider } from "@/components/cart/CartProvider"
 import { routing } from "@/i18n/routing"
 import "../globals.css"
 
@@ -53,7 +54,9 @@ export default async function LocaleLayout({
       <body className={`${geistSans.className} antialiased`}>
         <NextIntlClientProvider locale={locale} messages={messages}>
           <CookieConsentProvider>
-            {children}
+            <CartProvider>
+              {children}
+            </CartProvider>
             <CookieConsentBanner />
           </CookieConsentProvider>
         </NextIntlClientProvider>
